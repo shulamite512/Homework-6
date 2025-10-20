@@ -1,0 +1,70 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+ENV/
+venv.bak/
+
+# Virtual environment inside ai folder
+ai/venv/
+
+# Byte-compiled / optimized / DLL files
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MongoDB local DB files
+dump/
+
+# Uvicorn / ASGI
+*.pid
+
+# dotenv
+.env
+
+# Misc
+coverage/
+coverage.*
+.pytest_cache/
+
+# Ignore test artifacts
+*.coverage
+
+# Ignore compiled JavaScript or transpiled artifacts
+dist/
+
+# Ignore lock files if not desired
+# package-lock.json
+
+# End of file
